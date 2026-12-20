@@ -1,6 +1,6 @@
 # k-visual-scatter
 
-K1365 · 散点气泡图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1365 · 散点气泡图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 散点气泡图坐标投影与半径缩放器，支持负值域映射到屏幕像素并钳制气泡半径，拒绝非正视口。
 
@@ -11,7 +11,7 @@ K1365 · 散点气泡图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_scatter;`：
 
 ```sh
-k add kense-labs/k-visual-scatter --version "^0.1.0"
+k add kense-labs/k-visual-scatter --version "^0.1.1"
 k lock
 k audit
 ```
