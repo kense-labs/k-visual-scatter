@@ -11,5 +11,8 @@ fn main() {
 
     let top = visual_scatter::place_points(50, 100, -50, 50, 0, 100, 0, 200, 100);
     assert(top.ok && top.px == 200 && top.py == 0 && top.radius == 2);
+    assert(visual_scatter::scatter_diagnostic(0) == "ok");
+    assert(visual_scatter::scatter_diagnostic(1) == "invalid_scatter_domain_or_viewport");
+    assert(visual_scatter::scatter_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
