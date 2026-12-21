@@ -11,13 +11,13 @@ struct ScatterPoint {
     radius: i64  = 0,
 }
 
-fn scatter_diagnostic(rc: i64) -> const u8[:] {
+inline fn scatter_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_scatter_domain_or_viewport"; }
     return "unknown_error";
 }
 
-fn place_points(x: i64, y: i64, min_x: i64, max_x: i64, min_y: i64, max_y: i64, weight: i64, vp_w: i64, vp_h: i64) -> ScatterPoint {
+inline fn place_points(x: i64, y: i64, min_x: i64, max_x: i64, min_y: i64, max_y: i64, weight: i64, vp_w: i64, vp_h: i64) -> ScatterPoint {
     if vp_w <= 0 || vp_h <= 0 || max_x <= min_x || max_y <= min_y || weight < 0 {
         return ScatterPoint { ok: false, rc: 1, .. };
     }
